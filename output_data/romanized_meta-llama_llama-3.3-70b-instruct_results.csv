@@ -1,0 +1,320 @@
+row_id,dataset_type,model_name,comment,true_label,predicted_label
+0,romanized,meta-llama/llama-3.3-70b-instruct,Garti nai peero huna gari ruwaya cha bachara lai,0,2
+1,romanized,meta-llama/llama-3.3-70b-instruct,Geet ma arikai bolda kheri arkai hau hajur ko voice,0,1
+2,romanized,meta-llama/llama-3.3-70b-instruct,ghanti china ma vote halera rishi dhamala lai jitau,0,1
+3,romanized,meta-llama/llama-3.3-70b-instruct,Gifta chahi socherrai kinne xa nischalle,0,2
+4,romanized,meta-llama/llama-3.3-70b-instruct,Ginni lei jhau bhayo bicharaa,0,2
+5,romanized,meta-llama/llama-3.3-70b-instruct,Gobar sarna aau chito kaam nasaki interview dina gayexan,0,2
+6,romanized,meta-llama/llama-3.3-70b-instruct,GPA tw same raixa tw,0,2
+7,romanized,meta-llama/llama-3.3-70b-instruct,Guys ata pane maya dekhaidinu hola UK ko motovloger ,0,1
+8,romanized,meta-llama/llama-3.3-70b-instruct,Hajur ko daddy chai kata hunuhuxa diju,0,2
+9,romanized,meta-llama/llama-3.3-70b-instruct,Halka chitta bujhena surakxya lai 5 patak samma hug garda bau ko angalo ma 1 patak parenaxa mrb.. ,0,2
+10,romanized,meta-llama/llama-3.3-70b-instruct,Hami jasto sano YouTuber lai pani support garidenu hola,0,1
+11,romanized,meta-llama/llama-3.3-70b-instruct,Hami kaaaju khadai basda ramro hola jasto xa daaju,0,1
+12,romanized,meta-llama/llama-3.3-70b-instruct,Hamro tira 600 xa,0,1
+13,romanized,meta-llama/llama-3.3-70b-instruct,Hamro tira mal bokne kam hudai thiyo januhunna re wha?,0,2
+14,romanized,meta-llama/llama-3.3-70b-instruct,"Hamro tira ta 550/600 chha ta , pasal ma gayra yo post dekhahuda paisa ghatchha hola ta??",0,2
+15,romanized,meta-llama/llama-3.3-70b-instruct,Hamrolai hoina ramrolai vote ,0,1
+16,romanized,meta-llama/llama-3.3-70b-instruct,Haseko hasekai vae ma,0,1
+17,romanized,meta-llama/llama-3.3-70b-instruct,Hastai prank garesi k garnu hau,0,2
+18,romanized,meta-llama/llama-3.3-70b-instruct,herisakeko,0,2
+19,romanized,meta-llama/llama-3.3-70b-instruct,Hijo sutera uthiyo ki hijo sutera aaja uthiyo??,0,0
+20,romanized,meta-llama/llama-3.3-70b-instruct,History fernai parxa. ,0,2
+21,romanized,meta-llama/llama-3.3-70b-instruct,Hju ko Nisha dd gf ho haiii,0,1
+22,romanized,meta-llama/llama-3.3-70b-instruct,"Ho dada khukuri rum khayo vaney ruga khoki sancho hunxa ajha hamro tira ta jhoikhattey khanxa(khodo ko raksi,gheu ma jhan ni,chamal(rice)jira halni ani khani",0,1
+23,romanized,meta-llama/llama-3.3-70b-instruct,India  ko ta baato haru nai kya dami dami cha hw.. Nepal  ko ta singdhuli bato matai ramro cha teyo pani koi koi jaga ta condo jasto  ,0,1
+24,romanized,meta-llama/llama-3.3-70b-instruct,INDIAma INDIAN navayera ko HUNCHAta,0,2
+25,romanized,meta-llama/llama-3.3-70b-instruct,j hos  ramrari ho ,0,1
+26,romanized,meta-llama/llama-3.3-70b-instruct,Jaam dai re,0,1
+27,romanized,meta-llama/llama-3.3-70b-instruct,Jajarkot aaunu paryo mero dai,0,1
+28,romanized,meta-llama/llama-3.3-70b-instruct,janta janna chahanxan,0,1
+29,romanized,meta-llama/llama-3.3-70b-instruct,jati herey ni herau herau lagcha ,0,2
+30,romanized,meta-llama/llama-3.3-70b-instruct,jo keti aay pani ahile testai ho re,0,2
+31,romanized,meta-llama/llama-3.3-70b-instruct,jodha akbar serial hernu sabai tha hunx  aagra ko barema,0,1
+32,romanized,meta-llama/llama-3.3-70b-instruct,k ho k,0,0
+33,romanized,meta-llama/llama-3.3-70b-instruct,K huney??,0,0
+34,romanized,meta-llama/llama-3.3-70b-instruct,K kam grer aako rahexn,0,2
+35,romanized,meta-llama/llama-3.3-70b-instruct,Kahile kahi Sudhurparchim  tir ni aaunu paryo ni,0,2
+36,romanized,meta-llama/llama-3.3-70b-instruct,Kaila kai prank pani garnu na,0,2
+37,romanized,meta-llama/llama-3.3-70b-instruct,Kaju khayera kam gara la kaka,0,2
+38,romanized,meta-llama/llama-3.3-70b-instruct,Kam pani thari thari ko..,0,2
+39,romanized,meta-llama/llama-3.3-70b-instruct,Kam ramrai ho hai,0,1
+40,romanized,meta-llama/llama-3.3-70b-instruct,kapal palnu paro guru,0,1
+41,romanized,meta-llama/llama-3.3-70b-instruct,"Kashailaai khiii MATLAB naai bhaxain nischal Kati utsuk xan teti yrs paxi vhetdaa ni kashailaai wastaa xain ,",0,2
+42,romanized,meta-llama/llama-3.3-70b-instruct,Kasto aafnai aama jasto lagyo,0,2
+43,romanized,meta-llama/llama-3.3-70b-instruct,Kasto bachha jasari runu vako ho,0,2
+44,romanized,meta-llama/llama-3.3-70b-instruct,kasto result ayo dai,0,2
+45,romanized,meta-llama/llama-3.3-70b-instruct,Kate sojhi hok aama,0,2
+46,romanized,meta-llama/llama-3.3-70b-instruct,kati dhilo ho,0,2
+47,romanized,meta-llama/llama-3.3-70b-instruct,Kati samma gakat kura halxauVaneko kura lai vaneko hoina re Hera nalayek haru,0,2
+48,romanized,meta-llama/llama-3.3-70b-instruct,Katu ta khatra xa ta Mero dai,0,1
+49,romanized,meta-llama/llama-3.3-70b-instruct,Ke ho bro dr mahabir pun sir lai support nagarne ho ki timi pani eamaleko jhole hou,0,2
+50,romanized,meta-llama/llama-3.3-70b-instruct,Khai ta pin garako comment nai xaina ta,0,2
+51,romanized,meta-llama/llama-3.3-70b-instruct,Khana khadai theya,0,2
+52,romanized,meta-llama/llama-3.3-70b-instruct,Khanana ta Ani dhinxu vaneko haina  ris ma Pani hos chai kada Ra x anty ko,0,2
+53,romanized,meta-llama/llama-3.3-70b-instruct,Khoi ta vlog buda budi ko??,0,2
+54,romanized,meta-llama/llama-3.3-70b-instruct,Kina dhilo halixau vlog,0,1
+55,romanized,meta-llama/llama-3.3-70b-instruct,Kina ho didi dinkai vlog na launesadei halnus na hai sakey samma,0,2
+56,romanized,meta-llama/llama-3.3-70b-instruct,Kina sasu aamalaii anty vaneko bishal vailey,0,2
+57,romanized,meta-llama/llama-3.3-70b-instruct,"Kista haina , kissa vanxa daju !!!",0,1
+58,romanized,meta-llama/llama-3.3-70b-instruct,Ko ho ra yo ?,0,0
+59,romanized,meta-llama/llama-3.3-70b-instruct,kp baa lai aba ghar ma basnus rest garnus bhannu parla,0,2
+60,romanized,meta-llama/llama-3.3-70b-instruct,KP oli vanda badi gaff vayanara yo ta?,0,2
+61,romanized,meta-llama/llama-3.3-70b-instruct,Kullu district ho manli gau naam ho,0,1
+62,romanized,meta-llama/llama-3.3-70b-instruct,Kun desh gaako ho?,0,2
+63,romanized,meta-llama/llama-3.3-70b-instruct,La teso vaye euta geet gaunus,0,1
+64,romanized,meta-llama/llama-3.3-70b-instruct,la thik xa taj mahal puge jasto bho,0,2
+65,romanized,meta-llama/llama-3.3-70b-instruct,La yo dd lai car chalauna ne aaune raixa,0,2
+66,romanized,meta-llama/llama-3.3-70b-instruct,Lastai hasay ma chai,0,1
+67,romanized,meta-llama/llama-3.3-70b-instruct,Launa break up vako haina ra?,0,2
+68,romanized,meta-llama/llama-3.3-70b-instruct,LMC ko fulfrom k ho ?,0,0
+69,romanized,meta-llama/llama-3.3-70b-instruct,lu Congress ko post halyo abha Routine of Nepali Congress bhayoo haii,0,2
+70,romanized,meta-llama/llama-3.3-70b-instruct,ma mandaina savapati,0,2
+71,romanized,meta-llama/llama-3.3-70b-instruct,ma ni dherai mehenat gari vlog  banaunxu tara kasaile herdaina,0,2
+72,romanized,meta-llama/llama-3.3-70b-instruct,ma ni jane aba taj mahal,0,1
+73,romanized,meta-llama/llama-3.3-70b-instruct,Ma Pani 30 din Yango hanxu 20k prize disyona,0,1
+74,romanized,meta-llama/llama-3.3-70b-instruct,Ma pani varkhar kam garera aako,0,2
+75,romanized,meta-llama/llama-3.3-70b-instruct,ma timilai man paraunxu. tara usle malai man paraudaina.,0,2
+76,romanized,meta-llama/llama-3.3-70b-instruct,mah ho k salo testo nagara na didi lai,0,2
+77,romanized,meta-llama/llama-3.3-70b-instruct,mahabir pun dai lai madat garau,0,1
+78,romanized,meta-llama/llama-3.3-70b-instruct,Mahabir pun ko barema boldinu paryo dai,0,1
+79,romanized,meta-llama/llama-3.3-70b-instruct,Maile ni mehenta ka satha vlog banauxu kole ni herdain,0,2
+80,romanized,meta-llama/llama-3.3-70b-instruct,Malai nai aashu aayo aunty run vayera feri paxi hasye dherai maya,0,1
+81,romanized,meta-llama/llama-3.3-70b-instruct,Malai ni dey na euta kapada terai vaye ni dey yar,0,2
+82,romanized,meta-llama/llama-3.3-70b-instruct,Malai ni ktm Manai pardaina shopping garnu Lai ek din xuttaunu parxa..,0,2
+83,romanized,meta-llama/llama-3.3-70b-instruct,Malai ni support gardenu hai guyz,0,1
+84,romanized,meta-llama/llama-3.3-70b-instruct,Mama ra aama kada xan ta,0,2
+85,romanized,meta-llama/llama-3.3-70b-instruct,Man dukhyo yo vdio le,0,2
+86,romanized,meta-llama/llama-3.3-70b-instruct,Manali ko sunderta dekhawnu vayo.ati uttam,0,1
+87,romanized,meta-llama/llama-3.3-70b-instruct,Manxe bhabhuk vaira xa.,0,2
+88,romanized,meta-llama/llama-3.3-70b-instruct,masu bhat ko bebasta xaa kinai rutu,0,2
+89,romanized,meta-llama/llama-3.3-70b-instruct,Maxi penty chai mero fab kya ..,0,1
+90,romanized,meta-llama/llama-3.3-70b-instruct,Mero 3.85 ayo,0,1
+91,romanized,meta-llama/llama-3.3-70b-instruct,mero aakhama pani ashu ayo,0,2
+92,romanized,meta-llama/llama-3.3-70b-instruct,Mero baua aama  ko agadi tesari kt chyapeko vaya  mero antim din hunthyo..Tait...,0,2
+93,romanized,meta-llama/llama-3.3-70b-instruct,Mero ne aasu ayo,0,2
+94,romanized,meta-llama/llama-3.3-70b-instruct,mero ni 3.10 GPA aako,0,2
+95,romanized,meta-llama/llama-3.3-70b-instruct,mero ni aasu nai aayo didi mw ni bides xu,0,2
+96,romanized,meta-llama/llama-3.3-70b-instruct,Mero ni video herdenus na sabai nepali dada didi,0,1
+97,romanized,meta-llama/llama-3.3-70b-instruct,MERO PANI SUBSCRIBE BADAUNU PARYO,0,1
+98,romanized,meta-llama/llama-3.3-70b-instruct,Mero tw jamma 6 subscribers matrai hoicinxa baraii,0,2
+99,romanized,meta-llama/llama-3.3-70b-instruct,mobile na hernu na aama bolda,0,2
+100,romanized,meta-llama/llama-3.3-70b-instruct,Moh jastaii Hunu hundo raxa kaii ,0,1
+101,romanized,meta-llama/llama-3.3-70b-instruct,Momi ko man dukhcha prank nagarisyo,0,2
+102,romanized,meta-llama/llama-3.3-70b-instruct,Momile tha paihalnu vo mrb dai tapaile camera rakheko,0,1
+103,romanized,meta-llama/llama-3.3-70b-instruct,Mrb  dai ko video kinw aako xaina,0,2
+104,romanized,meta-llama/llama-3.3-70b-instruct,MRB bro mahabir pun sirko chunaba prachar prasarma madat garna paro k .,0,1
+105,romanized,meta-llama/llama-3.3-70b-instruct,Mrb daiko big fan jati kati hunuhunxa ata hajir hum la,0,1
+106,romanized,meta-llama/llama-3.3-70b-instruct,Mrb daju bibha kila gara ho ne,0,2
+107,romanized,meta-llama/llama-3.3-70b-instruct,MRB jasto vloggers le ta desh xodisake hami jhusilkira k garnu nepal ma batabaran nai xaina,0,2
+108,romanized,meta-llama/llama-3.3-70b-instruct,Mrb Ra suraxya KO real fan aaja herum Kati rahixan Malai subscribe gardinu,0,1
+109,romanized,meta-llama/llama-3.3-70b-instruct,mukh ma rakhne tel china kando ma ghui halnu parne,0,2
+110,romanized,meta-llama/llama-3.3-70b-instruct,mummy sanga ko aru video in rakhnu na dai,0,2
+111,romanized,meta-llama/llama-3.3-70b-instruct,nepal ayepaxi ka januhunxa,0,2
+112,romanized,meta-llama/llama-3.3-70b-instruct,Nepal xodera chahe kina janu vako mrb daju nepal mai ramaro theyo haina,0,2
+113,romanized,meta-llama/llama-3.3-70b-instruct,Nepalma basera lakhau kamauchhan bhanchhan  ra pani bidesh janai parne !,0,2
+114,romanized,meta-llama/llama-3.3-70b-instruct,New vlogs xito halnu paryo,0,1
+115,romanized,meta-llama/llama-3.3-70b-instruct,Garxa keto le,1,2
+116,romanized,meta-llama/llama-3.3-70b-instruct,Gift rmro raixa...,1,2
+117,romanized,meta-llama/llama-3.3-70b-instruct,gift tw dami x dai,1,1
+118,romanized,meta-llama/llama-3.3-70b-instruct,Hajur ko awaj kati mitho xa,1,1
+119,romanized,meta-llama/llama-3.3-70b-instruct,hajur ko tyo gaana mero favourite ho,1,1
+120,romanized,meta-llama/llama-3.3-70b-instruct,hajur ko vlogs le kasto man shanta banaunxa,1,1
+121,romanized,meta-llama/llama-3.3-70b-instruct,Hajur tesai ramri,1,1
+122,romanized,meta-llama/llama-3.3-70b-instruct,Harek vlog herinxa surakchhya ko,1,1
+123,romanized,meta-llama/llama-3.3-70b-instruct,History vaneko ferine chij ho Bhai.Balen aajaisamma aako thiyena ,1,2
+124,romanized,meta-llama/llama-3.3-70b-instruct,Hjr ko Big fan ho,1,1
+125,romanized,meta-llama/llama-3.3-70b-instruct,Hjr ko thulo fan ho mo raj Kumar tw ko ho ko ho Maro lagi thulo fan,1,1
+126,romanized,meta-llama/llama-3.3-70b-instruct,hoina jasle k bhanne pani bhaju le geet gauda bhanda ni bolya ni kati mitho k,1,2
+127,romanized,meta-llama/llama-3.3-70b-instruct,hope sab lai yatiko budi paros,1,2
+128,romanized,meta-llama/llama-3.3-70b-instruct,"Hy brother vedo upload gara na wating ma chu ..mero fav youtuber, dherai maya xa ",1,1
+129,romanized,meta-llama/llama-3.3-70b-instruct,j sochera jadaixau tyo safal hos,1,1
+130,romanized,meta-llama/llama-3.3-70b-instruct,Kashto ramro ho amaama ho ma tapai ko fan ho ni Didi,1,1
+131,romanized,meta-llama/llama-3.3-70b-instruct,Kasto khusi lauxa hajur ko vlog herda,1,1
+132,romanized,meta-llama/llama-3.3-70b-instruct,kasto majedar vlog,1,1
+133,romanized,meta-llama/llama-3.3-70b-instruct,Kasto man parxa ma lae tpi 2 Jana,1,2
+134,romanized,meta-llama/llama-3.3-70b-instruct,kasto ramailo aama,1,1
+135,romanized,meta-llama/llama-3.3-70b-instruct,kasto ramro jersey,1,1
+136,romanized,meta-llama/llama-3.3-70b-instruct,KAsto ramro jodi,1,1
+137,romanized,meta-llama/llama-3.3-70b-instruct,kasto talent vai ta,1,1
+138,romanized,meta-llama/llama-3.3-70b-instruct,Kati handsome ho vivid dai,1,1
+139,romanized,meta-llama/llama-3.3-70b-instruct,Kati mitho voice k surakshya kofan,1,1
+140,romanized,meta-llama/llama-3.3-70b-instruct,kati ramro aama ra budi,1,1
+141,romanized,meta-llama/llama-3.3-70b-instruct,Kati ramto soch honi aama ko ,1,1
+142,romanized,meta-llama/llama-3.3-70b-instruct,Kati soji ramri aama ani surkchya baini pani sarai ramri gyani ramri,1,1
+143,romanized,meta-llama/llama-3.3-70b-instruct,kati thulo man aunty ko,1,2
+144,romanized,meta-llama/llama-3.3-70b-instruct,Kehii kura ko ghamanda xhaiina yrr Nishchal ma ajhaii tyo bachpana xha sano sano kura maa khushii khojney,1,1
+145,romanized,meta-llama/llama-3.3-70b-instruct,Last ma git sunera jhan maja Ayo dajai,1,1
+146,romanized,meta-llama/llama-3.3-70b-instruct,Last majja aayo ni,1,1
+147,romanized,meta-llama/llama-3.3-70b-instruct,ma tmilai man paraunxu,1,1
+148,romanized,meta-llama/llama-3.3-70b-instruct,malai dainiki vlogs chaiyo. yestai pragati gara vai tmle,1,1
+149,romanized,meta-llama/llama-3.3-70b-instruct,malai nepali ekdam man parxa,1,1
+150,romanized,meta-llama/llama-3.3-70b-instruct,malai tapaiko video herna ekdam man parxa,1,1
+151,romanized,meta-llama/llama-3.3-70b-instruct,maya maya,1,1
+152,romanized,meta-llama/llama-3.3-70b-instruct,Maya xa hai sablai,1,2
+153,romanized,meta-llama/llama-3.3-70b-instruct,meri pyari didi,1,1
+154,romanized,meta-llama/llama-3.3-70b-instruct,mero dai dherai maya,1,1
+155,romanized,meta-llama/llama-3.3-70b-instruct,Mhlai kasto man parxh indiako vlog nepalko Vanda Pani,1,1
+156,romanized,meta-llama/llama-3.3-70b-instruct,molai  poni saboi  sathi  harule  support  garumna o   sathi  haru,1,1
+157,romanized,meta-llama/llama-3.3-70b-instruct,Mom ko soch nai kati ramro tesaile Mrb ma pani sabai Mom ko guud aako raxa,1,2
+158,romanized,meta-llama/llama-3.3-70b-instruct,Mrb  dai hunu vo vane chai Sarai majja lagna video harna lai pani,1,1
+159,romanized,meta-llama/llama-3.3-70b-instruct,Mrb man paraune yeta hajir humta,1,2
+160,romanized,meta-llama/llama-3.3-70b-instruct,Mrv mero vai ko maya x hai,1,1
+161,romanized,meta-llama/llama-3.3-70b-instruct,Multi tyalen hau nani,1,1
+162,romanized,meta-llama/llama-3.3-70b-instruct,Nepal ko bagh,1,2
+163,romanized,meta-llama/llama-3.3-70b-instruct,Nischal le airpot hainara vanda uk ta hyai bata ja was babal,1,2
+164,romanized,meta-llama/llama-3.3-70b-instruct,Nischal timi ta kati handsome hoo,1,1
+165,romanized,meta-llama/llama-3.3-70b-instruct,Nisha Ko Dai kati ramro bolxan,1,1
+166,romanized,meta-llama/llama-3.3-70b-instruct,nisha vako vlog tw gayab vako tho tw feri aunw thalaxa j hos khusi lago ,1,1
+167,romanized,meta-llama/llama-3.3-70b-instruct,Ombboo meila sa3 ma 45..zundera pass vako tappy la ta b+omboo meila c- pako haii katra how shreego,1,2
+168,romanized,meta-llama/llama-3.3-70b-instruct,Pahila bata babal ho ni mero dai,1,2
+169,romanized,meta-llama/llama-3.3-70b-instruct,photo babal,1,2
+170,romanized,meta-llama/llama-3.3-70b-instruct,Portugal ko jersey chai dami xa hai,1,1
+171,romanized,meta-llama/llama-3.3-70b-instruct,ramailo bhayo yo vlog herera,1,1
+172,romanized,meta-llama/llama-3.3-70b-instruct,ramailo gara baini,1,1
+173,romanized,meta-llama/llama-3.3-70b-instruct,ramri buhari,1,1
+174,romanized,meta-llama/llama-3.3-70b-instruct,ramro hos tmro yatra,1,1
+175,romanized,meta-llama/llama-3.3-70b-instruct,Ramro lagyo tajmahal,1,1
+176,romanized,meta-llama/llama-3.3-70b-instruct,sadhai khusi rahanus,1,1
+177,romanized,meta-llama/llama-3.3-70b-instruct,Samip le auta geet gayeko halnu paryo Christian geet voice akdam Ramro cha,1,1
+178,romanized,meta-llama/llama-3.3-70b-instruct,Sarai maja ayo nii . Mumi ko boli sarai ramro,1,1
+179,romanized,meta-llama/llama-3.3-70b-instruct,sarai ramro kaam sadaiba seva ma dekhna pau,1,1
+180,romanized,meta-llama/llama-3.3-70b-instruct,Sasu buhari ko maya sadhi yastai hos,1,2
+181,romanized,meta-llama/llama-3.3-70b-instruct,Sasu buhari yatiko mileyako dekhada Derai KHUSI lagyo,1,1
+182,romanized,meta-llama/llama-3.3-70b-instruct,shreya didi kasti ramri bhako,1,1
+183,romanized,meta-llama/llama-3.3-70b-instruct,shreya ko kapal kalo thik dekhinxa,1,2
+184,romanized,meta-llama/llama-3.3-70b-instruct,"So humble guyz,  sab Lai dherai support grxa yai rmro lagxaa",1,1
+185,romanized,meta-llama/llama-3.3-70b-instruct,Surakshya jasto xori banauna mon xa,1,2
+186,romanized,meta-llama/llama-3.3-70b-instruct,Surakshya ko sasu ra mahabir pun ko kura ustai laux k malai  sada jiban uchhh bichaar,1,1
+187,romanized,meta-llama/llama-3.3-70b-instruct,suva yatra dai,1,1
+188,romanized,meta-llama/llama-3.3-70b-instruct,T shirt chaihi babal chha ho !,1,1
+189,romanized,meta-llama/llama-3.3-70b-instruct,tapai dui jana kasto thyakka suhaune jodi,1,2
+190,romanized,meta-llama/llama-3.3-70b-instruct,Tapailai guitar leeda ramro dekhinxa ani swor ni ramro xa,1,1
+191,romanized,meta-llama/llama-3.3-70b-instruct,thikai xa tmle ramro garxau,1,1
+192,romanized,meta-llama/llama-3.3-70b-instruct,thulo fan vauju,1,1
+193,romanized,meta-llama/llama-3.3-70b-instruct,timi mero paran ho ni maya,1,1
+194,romanized,meta-llama/llama-3.3-70b-instruct,tme ekdin thulo youruber banne xau,1,1
+195,romanized,meta-llama/llama-3.3-70b-instruct,tme kina testi ramri,1,1
+196,romanized,meta-llama/llama-3.3-70b-instruct,tmle yo bhanda ramro garna sakxau ,1,1
+197,romanized,meta-llama/llama-3.3-70b-instruct,tmro bolne saili ekdam man paryo hai,1,1
+198,romanized,meta-llama/llama-3.3-70b-instruct,tmro ujjwal bhavisya ko shuvakamana,1,1
+199,romanized,meta-llama/llama-3.3-70b-instruct,Uncle chai babal ho .,1,2
+200,romanized,meta-llama/llama-3.3-70b-instruct,vasa kati farak tar apani sunna ramailo lagne k,1,1
+201,romanized,meta-llama/llama-3.3-70b-instruct,Vauju chuwak xan,1,2
+202,romanized,meta-llama/llama-3.3-70b-instruct,Vauju kii sathi Kati ramri ho vne,1,2
+203,romanized,meta-llama/llama-3.3-70b-instruct,video man paryo,1,1
+204,romanized,meta-llama/llama-3.3-70b-instruct,Vlog garnuna dai hajur ko clog herna kasto majja aaunxa,1,1
+205,romanized,meta-llama/llama-3.3-70b-instruct,Welcome back mero vai,1,1
+206,romanized,meta-llama/llama-3.3-70b-instruct, kati ramro paribar,1,1
+207,romanized,meta-llama/llama-3.3-70b-instruct,Yasti ramri aama lai hirdaie dekhi nman xa,1,1
+208,romanized,meta-llama/llama-3.3-70b-instruct,yestai video banairakha ekdami dami,1,1
+209,romanized,meta-llama/llama-3.3-70b-instruct,Yeti saano umermai timi sabai kurama kati  talent xau,1,2
+210,romanized,meta-llama/llama-3.3-70b-instruct,Yettiko sasu aama chai hunu paro hai jindagaanina,1,2
+211,romanized,meta-llama/llama-3.3-70b-instruct,Yo bhai le desh haalluxa herdai jau,1,2
+212,romanized,meta-llama/llama-3.3-70b-instruct,Yo dai le chai kei ramro garxa hai,1,1
+213,romanized,meta-llama/llama-3.3-70b-instruct,Yo dekhera na ramro lagyo yatro sangharsa garera pani antim  ma bidesh nai janu parni raixa bhavisya banauna,1,1
+214,romanized,meta-llama/llama-3.3-70b-instruct,yo har nai hoina ho jeet nai ho,1,2
+215,romanized,meta-llama/llama-3.3-70b-instruct,Yo vlog sarai ramailo,1,1
+216,romanized,meta-llama/llama-3.3-70b-instruct,Nicholas ji bua lai bhihan beluka ek ek chilam ganja khanu vanidinu j rog vayeni niko hunxa,2,2
+217,romanized,meta-llama/llama-3.3-70b-instruct,Oi mrb surakhyya lai hurt grxas teri ma kukur,2,2
+218,romanized,meta-llama/llama-3.3-70b-instruct,padhnu lekhnu xaina vlog gardai basa tme haru,2,2
+219,romanized,meta-llama/llama-3.3-70b-instruct,Panauti lagaisakey ko thiyo tw bihanai,2,2
+220,romanized,meta-llama/llama-3.3-70b-instruct,panauti lagyo.,2,2
+221,romanized,meta-llama/llama-3.3-70b-instruct,Radaa ko ban ai panii hasxaa Tero yo status dekhayraa,2,2
+222,romanized,meta-llama/llama-3.3-70b-instruct,Ramailo vayo mom sagha ko vlog herda time gako nai tha paina,2,1
+223,romanized,meta-llama/llama-3.3-70b-instruct,"Raswopa ka kalanka hos Tero vasan suneka xou khate
+",2,2
+224,romanized,meta-llama/llama-3.3-70b-instruct,Routine Of Nepal Banda thukka sala,2,2
+225,romanized,meta-llama/llama-3.3-70b-instruct,sabai Ghar ma chaiyeko saman kinerw content KO Kami bako ho,2,2
+226,romanized,meta-llama/llama-3.3-70b-instruct,Shreeya nani ko rish besi vayo. chataki,2,2
+227,romanized,meta-llama/llama-3.3-70b-instruct,side lag,2,2
+228,romanized,meta-llama/llama-3.3-70b-instruct,Surakshya le kati nakal pareko hola,2,2
+229,romanized,meta-llama/llama-3.3-70b-instruct,sut tya ta bejati,2,2
+230,romanized,meta-llama/llama-3.3-70b-instruct,Ta ko hos ra tesko jawaf dine? Jasle bolyo tesle jawaf dinxa bikau dollar wala  page!,2,2
+231,romanized,meta-llama/llama-3.3-70b-instruct,tamij sikh pahile,2,2
+232,romanized,meta-llama/llama-3.3-70b-instruct,tero mukh dekhera ulti ayo ,2,2
+233,romanized,meta-llama/llama-3.3-70b-instruct,tero vlog kasaile na heros,2,2
+234,romanized,meta-llama/llama-3.3-70b-instruct,Thug ko party ghante,2,2
+235,romanized,meta-llama/llama-3.3-70b-instruct,US mai basne gari gako vane chai MR lai kutdinxu tespaxi,2,2
+236,romanized,meta-llama/llama-3.3-70b-instruct,veda haru ,2,2
+237,romanized,meta-llama/llama-3.3-70b-instruct,Vote ko lagi lagako jersey ho bajhukinu hola Kei khyasne wala xina yo mula Le ni,2,2
+238,romanized,meta-llama/llama-3.3-70b-instruct,wakka dikka lagyo,2,2
+239,romanized,meta-llama/llama-3.3-70b-instruct,xakka,2,2
+240,romanized,meta-llama/llama-3.3-70b-instruct,xi xi kasto badar jasto anuhar ,2,2
+241,romanized,meta-llama/llama-3.3-70b-instruct,xya xya jamma 3.1 GPA lyako,2,2
+242,romanized,meta-llama/llama-3.3-70b-instruct,xyaa vim dai le jasto nwgarnu nw,2,2
+243,romanized,meta-llama/llama-3.3-70b-instruct,Yeslai lakhetnu parxa hai tya bata ni bakhra chorera hidlani,2,2
+244,romanized,meta-llama/llama-3.3-70b-instruct,yeslai ta chaur ma lagera kutnu parxa,2,2
+245,romanized,meta-llama/llama-3.3-70b-instruct,Yesto ni prank huncha waiyat bekar ma aunty runu bhayo,2,2
+246,romanized,meta-llama/llama-3.3-70b-instruct,yinlai unfollow garne abhiyan garau hai,2,2
+247,romanized,meta-llama/llama-3.3-70b-instruct,Yo gajedi doctor pani ho,2,0
+248,romanized,meta-llama/llama-3.3-70b-instruct,yo jersey kholna patham tw yeslai aarko game harna xaina hamlai,2,2
+249,romanized,meta-llama/llama-3.3-70b-instruct,Ysly po panauti lako raixa bakhrey,2,2
+250,romanized,meta-llama/llama-3.3-70b-instruct,Natak,2,2
+251,romanized,meta-llama/llama-3.3-70b-instruct,Varasta charee ko xora xori hunu vanda kukur hunu ramro ,2,1
+252,romanized,meta-llama/llama-3.3-70b-instruct,Ajhai kati dherai ghar?,2,0
+253,romanized,meta-llama/llama-3.3-70b-instruct,Tero baba ra tero sasura  ani tero tho gunda husband ra tero kubudhi ley ahile tero santan ley yo dhsa bhognu pareko cha. Ahjai pani tero thutuno bandha hundaina? Zathi CHUP LAG!,2,2
+254,romanized,meta-llama/llama-3.3-70b-instruct,Kantipur waaaa k re desh rastya wacaakkkk re?? Sala hami le mero umer le ho hai hola buchdaai ako ani kantipur Timi haru le Garda ho samaya ajai sudraaaa natra sakinxauuuuuuuuuuuuuuuuuuuuuui,2,2
+255,romanized,meta-llama/llama-3.3-70b-instruct,Majjak X hai k vako x yo TYO hoina KO Timi  chup nagritra dhekhau Paila sasura KO? Ani buda lai jail haaalaaaa nautanki garrxau Timi natakj j Vanya Pani hami le patuni,2,2
+256,romanized,meta-llama/llama-3.3-70b-instruct,Manabta hajur harla gaumanu vako xa,2,1
+257,romanized,meta-llama/llama-3.3-70b-instruct,Natak yesko,2,1
+258,romanized,meta-llama/llama-3.3-70b-instruct,Bihe agadi bf sanga sutdai hide paxi k garnu,2,2
+259,romanized,meta-llama/llama-3.3-70b-instruct,Hami nepaliko ankha Banda garera   jade j vanyo yesaima vedako hul jasto vanera hidne bani kahile nahatne vo,2,2
+260,romanized,meta-llama/llama-3.3-70b-instruct,Chup jathii dherai hall na gar,2,2
+261,romanized,meta-llama/llama-3.3-70b-instruct,Jalauxan vanera ahaile media ma royeko ho hajur sba saboi sachet xan janata,2,1
+262,romanized,meta-llama/llama-3.3-70b-instruct,vane halexa. Pahila yehi daju ko behey gardim na.,2,2
+263,romanized,meta-llama/llama-3.3-70b-instruct,Baniya pani sano chitako manche rehecha,2,2
+264,romanized,meta-llama/llama-3.3-70b-instruct,Nepaliharu afugarna nasake si arulae ni garnanasakos vanne vabnale nai ho garib vayko,2,2
+265,romanized,meta-llama/llama-3.3-70b-instruct,Sutkeri Bhatta Samet Naxodne Bauki xori.,2,2
+266,romanized,meta-llama/llama-3.3-70b-instruct,Thik xa ramrai ho aba yaad rahos manis ma. vrastachari garne soch dimag batai hat ne gari yesari tarsaunu parxa.,2,2
+267,romanized,meta-llama/llama-3.3-70b-instruct,magarmach ko asu,2,2
+268,romanized,meta-llama/llama-3.3-70b-instruct,Yo muge ko ho jpt halako xa ghu khanxa ki k ho tapaila,2,2
+269,romanized,meta-llama/llama-3.3-70b-instruct,Katie natak grna sakeko yo Bahini le,2,1
+270,romanized,meta-llama/llama-3.3-70b-instruct,aru ghar rahexa ra kina roki natak garxes,2,2
+271,romanized,meta-llama/llama-3.3-70b-instruct,Yo khatam raixa sisan ,2,2
+272,romanized,meta-llama/llama-3.3-70b-instruct,Awa j nahunu theo bayo ..awa yo sab kotaira k garnu jati kotaira UTI ganaunxa..uileko kura khuilera gayo samjinu,2,2
+273,romanized,meta-llama/llama-3.3-70b-instruct,nautanki kura ra jankari dini    ho bhani aaba dekhi aanand nepal pani sunidaina,2,2
+274,romanized,meta-llama/llama-3.3-70b-instruct,Desh ko chinta chaina neta bhayera afno gharko chinta?  Afno ghar ko bihe ko chinta re esto pani huncha,2,2
+275,romanized,meta-llama/llama-3.3-70b-instruct,Ke ko tanav brastachar garera atha sampati kamayeko cha,2,2
+276,romanized,meta-llama/llama-3.3-70b-instruct,ketketi aaya guleli khalaya matengra ko satyanaas..,2,2
+277,romanized,meta-llama/llama-3.3-70b-instruct,Ma kei bolina,2,2
+278,romanized,meta-llama/llama-3.3-70b-instruct,"KTM ma duita duita ghar chha ta, ani tyo ghar tyatikai baneko ho ta ? Sab vrastachar bat baneko ho",2,2
+279,romanized,meta-llama/llama-3.3-70b-instruct,Hajarau Dil Ra rista tuteko xa Tesko jimmedar chahi KO hooTimi haru jasta vrasthachar janawar haru le garda,2,2
+280,romanized,meta-llama/llama-3.3-70b-instruct,Yo graib ko kati wata ghar cha,2,2
+281,romanized,meta-llama/llama-3.3-70b-instruct,politician ko chora chori kasto huncha ta ho.? ,2,2
+282,romanized,meta-llama/llama-3.3-70b-instruct,20000 doller echange grda 22 lakh jamma pagal tero bau lai bana tetikhera kamti mani 1 doller ko  129 npr dekhi 133 npr thyo,2,2
+283,romanized,meta-llama/llama-3.3-70b-instruct,GhantaaaaaChutiya banawdaiixa ,2,2
+284,romanized,meta-llama/llama-3.3-70b-instruct,Aaba shrinkhala le tyo 250 ko kurtha haina vanera Excel sheet banauxa,2,2
+285,romanized,meta-llama/llama-3.3-70b-instruct,900k harami haru ko ko rahechan ta. unarko pani alikati khaja paani garau ta.,2,2
+286,romanized,meta-llama/llama-3.3-70b-instruct,Kar chhali ko muddaa laagchha,2,2
+287,romanized,meta-llama/llama-3.3-70b-instruct,"Kati dherai. Rupiya charge garne Rahecha, omg,",2,2
+288,romanized,meta-llama/llama-3.3-70b-instruct,Varasta char ko xori ko bolie saro cheypari,2,2
+289,romanized,meta-llama/llama-3.3-70b-instruct,Kasto nacheteko Nepali... Aajai justify po garcha.... Bau le Nepali luteko paisa ma mooj garne fata haru !!!,2,2
+290,romanized,meta-llama/llama-3.3-70b-instruct,Jabo Euta ribon kateko 50000 dekhi 2 lakh samma liyesi yestai hune ho.,2,2
+291,romanized,meta-llama/llama-3.3-70b-instruct,Yo bhanda ta ramri meri budi nai cha. Mero budi tah Miss World hunu parne teso bhaye.,2,1
+292,romanized,meta-llama/llama-3.3-70b-instruct,Tmi pani Natak parera nabola natani,2,2
+293,romanized,meta-llama/llama-3.3-70b-instruct,Feri chudelniko arko natak Timro bau  desh lutne  bhrastrachari nai hoo,2,2
+294,romanized,meta-llama/llama-3.3-70b-instruct,tukka muji bhalu tero bau chor randy tukka talai more,2,2
+295,romanized,meta-llama/llama-3.3-70b-instruct,Yo muji royera kei hunna ....vak muji nepal xodera,2,2
+296,romanized,meta-llama/llama-3.3-70b-instruct,Serbahadur deuba ko Xoro Garib vannu ustai ho,2,2
+297,romanized,meta-llama/llama-3.3-70b-instruct,Sala khate neta ko chora chori,2,2
+298,romanized,meta-llama/llama-3.3-70b-instruct,Xyaaa  USA gayera padna nasakey pani !!Teti jabo excel   k vannu hmm shame shame,2,2
+299,romanized,meta-llama/llama-3.3-70b-instruct,ka garnu tw timro bau le lutnu  lutisake paxi timlai navanna  ni sochna sakena hola hamlerunchi,2,2
+300,romanized,meta-llama/llama-3.3-70b-instruct,Sisan baniyako shrap lagexa yrrr,2,2
+301,romanized,meta-llama/llama-3.3-70b-instruct,aanuhar kati na ramro xa yarr haii...xoina hou ramri,2,1
+302,romanized,meta-llama/llama-3.3-70b-instruct,Ghar ghar ko bharstachar cha ko kaam cha  yaha ka sanj bepari dakhi tol tol ka pasaly gher gher bhada lagayera  chusne ghar beti kas kasko  barema bhanne,2,2
+303,romanized,meta-llama/llama-3.3-70b-instruct,Nepal bigarne pariwar ko buhari budi,2,2
+304,romanized,meta-llama/llama-3.3-70b-instruct,Bhai Nepal gayo 10 Saal pachadi .. .. Bal matre hoina Dimag laga ..,2,2
+305,romanized,meta-llama/llama-3.3-70b-instruct,NATAK NAI HO,2,2
+306,romanized,meta-llama/llama-3.3-70b-instruct,baini yeuta post ko lagi 3 to 5lakh  kapauni daju chai rudai bhada  majna baira jani ? Pachenna no didi,2,2
+307,romanized,meta-llama/llama-3.3-70b-instruct,hahahaha aajakal ka baccha haru !,2,1
+308,romanized,meta-llama/llama-3.3-70b-instruct,Fake accent bolera Nepal ko sheer jhukais.,2,2
+309,romanized,meta-llama/llama-3.3-70b-instruct,Eva Giri ... timilai ghopto parera sisnupani haanesi boli normal hunchha ki?,2,2
+310,romanized,meta-llama/llama-3.3-70b-instruct,Haina xyori manxey ko khutta taanney xyori manxe nai hunna vanne chai kun time ma xaha,2,2
+311,romanized,meta-llama/llama-3.3-70b-instruct,kun style ho yo bolne hau,2,2
+312,romanized,meta-llama/llama-3.3-70b-instruct,Bow ko paissa uudawnay haru.. Tyapa layera,2,2
+313,romanized,meta-llama/llama-3.3-70b-instruct,papa ki pari haru ram ram,2,1
+314,romanized,meta-llama/llama-3.3-70b-instruct,bolne tarika kasto hai nepali celebrity haru ko,2,2
+315,romanized,meta-llama/llama-3.3-70b-instruct,kasto khatra Khatra Influencer harko Interview Leko hau amamama thait ,2,2
+316,romanized,meta-llama/llama-3.3-70b-instruct,Yo black jacket keti KO hora khaas maa ?,2,2
+317,romanized,meta-llama/llama-3.3-70b-instruct,Chya cha yesto podcast ma bolnai na jaaney autari kalakaar haru !,2,2
